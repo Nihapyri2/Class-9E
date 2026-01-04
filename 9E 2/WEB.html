@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1200">
+    <title>9Emerald</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <!-- NAVBAR -->
+
+    <div class="Navbar">
+        <h1 class="LOGO">9 Emerald</h1>
+        <ul class="Element-Navbar">
+            <li> <a href="#" class="Element">HOME</a></li>
+            <li> <a href="#student-section" class="Element">STUDENT</a></li>
+            <li> <a href="#achievement" class="Element">OUR STORY</a></li>
+            <li> <a href="javascript:void(0)" class="Element" id="music-btn">PLAY MUSIC</a></li>
+        </ul>
+
+    </div>
+
+    <!-- MENU -->
+
+
+    <div class="MENU">
+        <h2 class="teksMenu">The Evolution of Profession</h2>
+        <div class="container-foto">
+            <img src="Foto Menu.jpeg" class="fotoMenu" style="width: auto;" height="auto" />
+            <img src="Army fadhil.jpeg" class="fotoMenu" style="width: auto;" height="auto" />
+        </div>
+    </div>
+
+    <!-- Student -->
+
+    <div class="STUDENT" id="student-section">
+        <h2 class="Title">9 Emerald Student</h2>
+        <div class="list-student">
+
+            <div class="kartu">
+                <div class="kartuGambar">
+                    <img src="Siswa1.png" alt="Foto Siswa">
+                </div>
+                <div class="kartuInfo">
+                    <h3>Mr Beast</h3>
+                    <p class="Absen">Absen: 1</p>
+                    <p class="Cita-cita">Cita Cita: Youtuber Terkenal</p>
+                </div>
+            </div>
+
+            <div class="kartu">
+                <div class="kartuGambar">
+                    <img src="Siswa2.png" alt="Foto Siswa">
+                </div>
+                <div class="kartuInfo">
+                    <h3>Elon Musk</h3>
+                    <p class="Absen">Absen: 2</p>
+                    <p class="Cita-cita">Cita Cita: Orang Terkaya</p>
+                </div>
+            </div>
+
+            <div class="kartu">
+                <div class="kartuGambar">
+                    <img src="Siswa3.png" alt="Foto Siswa">
+                </div>
+                <div class="kartuInfo">
+                    <h3>Ishowspeed</h3>
+                    <p class="Absen">Absen: 3</p>
+                    <p class="Cita-cita">Cita Cita: Atlet</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="ACHIEVEMENT" id="achievement">
+        <h2 class="Title">OUR STORY</h2>
+
+        <div class="Slider-wrap">
+            <div class="Slider-container">
+                <div class="slide">
+                    <img src="Story1.jpeg" alt="story1">
+                    <div class="slide-text">
+                        <h3>CLADYO FEGAR E.P</h3>
+                        <p>Cladyo adalah orang yang lucu, suka menghibur temannya, dia juga selalu bisa diandalkan,
+                            sifatnya yang baik sangat berarti bagi seluruh temannya</p>
+                    </div>
+                </div>
+
+                <div class="slide">
+                    <img src="Story2.jpeg" alt="story2">
+                    <div class="slide-text">
+                        <h3>1 KELAS 2 BATIK</h3>
+                        <p>Kami 1 kelas dianjurkan untuk mengikuti kokulikuler membatik, 1 kelas diberi 2 kain putih
+                            untuk berikan corak batik dari ide sendiri</p>
+                    </div>
+                </div>
+
+                <div class="slide">
+                    <img src="Story3.jpeg" alt="story3">
+                    <div class="slide-text">
+                        <h3>HARI GURU</h3>
+                        <p>Kami sebagai murid yang haus akan ilmu, sangat berterimakasih dengan ibu dan bapak guru, yeng
+                            telah mendidik kami, sampai di titik ini</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <audio id="backsound" loop>
+        <source src="Back-to-friend.mp3" type="audio/mpeg">
+    </audio>
+
+    <script>
+        const musicBtn = document.getElementById('music-btn');
+        const lagu = document.getElementById('backsound');
+        let sedangPutar = false;
+
+        musicBtn.addEventListener('click', function () {
+            if (!sedangPutar) {
+                lagu.play();
+                musicBtn.innerText = "PAUSE MUSIC";
+                musicBtn.style.background = "#ff4d4d"; // Warna merah saat diputar (opsional)
+                sedangPutar = true;
+            } else {
+                lagu.pause();
+                musicBtn.innerText = "PLAY MUSIC";
+                musicBtn.style.background = "rgba(255, 255, 255, 0.1)"; // Kembali ke warna awal
+                sedangPutar = false;
+            }
+
+        });
+    </script>
+</body>
+
+</html>
